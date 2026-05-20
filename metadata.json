@@ -1,0 +1,6 @@
+{
+  "name": "Blume BOT",
+  "description": "Gerador inteligente de respostas e análise de avaliações para o Hotel Blumenau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
